@@ -19,6 +19,16 @@ Gemelo digital 3D, en un solo archivo HTML, de las instalaciones del Observatori
 | **Logística** | Flujo de abastecimiento, accesos y servicios distintos para cada complejo. |
 | **Recorrido guiado y capturas** | Tour automático y exportación de imagen. |
 
+## Qué falta para que sea un gemelo digital
+
+Hoy es una **maqueta digital** con datos públicos, simulados y esquemáticos. Para ser un gemelo digital de verdad, el modelo tiene que estar conectado al estado real de las instalaciones:
+
+1. **Clima comparado con la estación meteorológica del observatorio.** El clima en vivo actual viene de Open-Meteo (modelo global). Debería contrastarse con la estación meteorológica de cada instalación (viento, temperatura, humedad, seeing) y mostrar la diferencia.
+2. **Sensores en las partes críticas** de los observatorios y telescopios: cúpulas y puertas, monturas y ejes, espejos y su refrigeración, sistemas de energía y climatización, antenas y transportadores en ALMA.
+3. **Conexión con la operación, la logística y la mantención:** estado de cada telescopio (observando, cerrado, en mantención), abastecimiento y traslados, y órdenes de trabajo y planes de mantención, para que el gemelo refleje y anticipe lo que ocurre en terreno.
+
+Mientras eso no exista, los valores marcados **SIM** ocupan el lugar de esos datos.
+
 ## Capturas
 
 ![Mapa de Chile](docs/img/01-mapa-chile.jpg)
@@ -79,7 +89,9 @@ NOTICE.md, CREDITS.md Aviso y créditos (ESO CC BY 4.0, Open-Meteo, Natural Eart
 - [x] Reloj en tiempo real y clima en vivo.
 - [x] Versión móvil.
 - [ ] Modelos más detallados de VISTA, VST y el telescopio de 3,6 m.
-- [ ] Datos meteorológicos de los propios observatorios (ESO Ambient Conditions), si se dispone de acceso.
+- [ ] Comparar el clima con la estación meteorológica de cada instalación.
+- [ ] Sensores en las partes críticas de observatorios y telescopios.
+- [ ] Conexión con operación, logística y mantención.
 
 ## Autor
 

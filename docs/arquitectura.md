@@ -27,3 +27,15 @@ data/map_geo.json + tools/chile_geo.py ─┘
 ## Datos
 
 Cada valor se marca en la interfaz como REAL (fuente citada), SIM (simulado) o ESQ (esquemático). No hay servidor ni base de datos; la única llamada externa es Open-Meteo, que falla sin consecuencias si se abre el archivo localmente.
+
+## Hacia un gemelo digital conectado
+
+```
+Estación meteorológica de cada sitio ─┐
+Sensores en partes críticas ──────────┼─► capa de datos ─► gemelo (reemplaza valores SIM)
+Operación · logística · mantención ───┘
+```
+
+- **Clima:** comparar Open-Meteo con la estación meteorológica de la instalación y mostrar la diferencia.
+- **Sensores:** cúpulas y puertas, monturas, espejos y refrigeración, energía y climatización, antenas y transportadores.
+- **Sistemas de negocio:** estado de operación de cada telescopio, abastecimiento y traslados, órdenes de trabajo y planes de mantención.
