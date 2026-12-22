@@ -1,6 +1,6 @@
 # Gemelo digital · ESO Chile
 
-🔗 **Demo en vivo:** [https://funny-kataifi-4943dd.netlify.app/](https://funny-kataifi-4943dd.netlify.app/)
+🔗 **Demo en vivo:** [https://eso-chile-gemelo-digital.netlify.app/](https://eso-chile-gemelo-digital.netlify.app/)
 
 Gemelo digital 3D, en un solo archivo HTML, de las instalaciones del Observatorio Europeo Austral (ESO) en Chile: La Silla, Paranal (VLT), Cerro Armazones (ELT), Chajnantor (ALMA/APEX), ALMA OSF, CTAO-Sur y las oficinas de Vitacura. Funciona en PC y celular, sin instalación.
 
