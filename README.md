@@ -6,6 +6,12 @@ Gemelo digital 3D, en un solo archivo HTML, de las instalaciones del Observatori
 
 > **Importante:** proyecto personal, no oficial de ESO. Cada dato se marca como **REAL** (fuente pública citada), **SIM** (simulado) o **ESQ** (esquemático). Modelos 3D derivados de ESO, crédito ESO, CC BY 4.0. Ver [NOTICE.md](NOTICE.md) y [CREDITS.md](CREDITS.md).
 
+## Propósito
+
+Este gemelo es parte de una serie de **gemelos digitales de distintas industrias** (minería, astronomía y otras), hechos para explorar el potencial de los gemelos digitales en el **mantenimiento y la logística**: anticipar fallas, saber qué repuestos tener, dónde y cuándo, y planificar traslados y trabajos con datos en vez de intuición.
+
+ESO es un buen caso de estudio: instalaciones aisladas en el desierto y a gran altura, equipos únicos con décadas de vida útil, ventanas de mantención acotadas por la operación nocturna y una logística larga desde Santiago y Europa. Es probable que ESO ya maneje internamente varias de estas ideas (ver [Qué hace ESO hoy](docs/estado-del-arte.md)); el objetivo aquí no es reemplazar eso, sino mostrar el concepto de punta a punta con datos públicos y simulados, y llevarlo a otras industrias.
+
 ## Qué incluye
 
 | Función | Detalle |
@@ -27,7 +33,9 @@ Hoy es una **maqueta digital** con datos públicos, simulados y esquemáticos. P
 2. **Sensores en las partes críticas** de los observatorios y telescopios: cúpulas y puertas, monturas y ejes, espejos y su refrigeración, sistemas de energía y climatización, antenas y transportadores en ALMA.
 3. **Conexión con la operación, la logística y la mantención:** estado de cada telescopio (observando, cerrado, en mantención), abastecimiento y traslados, y órdenes de trabajo y planes de mantención, para que el gemelo refleje y anticipe lo que ocurre en terreno.
 
-Mientras eso no exista, los valores marcados **SIM** ocupan el lugar de esos datos.
+4. **Modelos predictivos de repuestos:** a partir de la telemetría y del historial de fallas, estimar la vida remanente de cada componente crítico y traducirla en qué repuestos tener en bodega, en qué sitio y con cuánta anticipación pedirlos, considerando los tiempos de traslado a cada observatorio.
+
+Mientras eso no exista, los valores marcados **SIM** ocupan el lugar de esos datos. Lo que ESO ya publica sobre estos temas está resumido en [docs/estado-del-arte.md](docs/estado-del-arte.md).
 
 ## Capturas
 
@@ -78,7 +86,7 @@ data/map_geo.json     Contorno de Chile (Natural Earth 50 m)
 build.py              Arma index.html
 tools/                Posiciones de sitios y scripts de conversión del modelo del ELT
 tests/                Pruebas de Playwright (escritorio y móvil)
-docs/                 Arquitectura, historial de versiones y capturas
+docs/                 Arquitectura, estado del arte en ESO, historial y capturas
 NOTICE.md, CREDITS.md Aviso y créditos (ESO CC BY 4.0, Open-Meteo, Natural Earth)
 ```
 
@@ -92,6 +100,8 @@ NOTICE.md, CREDITS.md Aviso y créditos (ESO CC BY 4.0, Open-Meteo, Natural Eart
 - [ ] Comparar el clima con la estación meteorológica de cada instalación.
 - [ ] Sensores en las partes críticas de observatorios y telescopios.
 - [ ] Conexión con operación, logística y mantención.
+- [ ] Modelo predictivo de repuestos (vida remanente → stock por sitio y fecha de pedido).
+- [ ] Llevar el mismo esquema a gemelos de otras industrias.
 
 ## Autor
 
