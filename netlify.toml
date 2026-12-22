@@ -1,0 +1,9 @@
+# Sitio estático: index.html ya viene armado en el repositorio (python3 build.py lo regenera).
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer"

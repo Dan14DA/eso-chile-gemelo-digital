@@ -1,0 +1,17 @@
+node_modules/
+.env
+.env.*
+*.local
+secrets*
+.DS_Store
+Thumbs.db
+*.log
+__pycache__/
+*.pyc
+/tmp/
+# Modelos originales de ESO (STEP/OBJ): no se versionan
+*.step
+*.stp
+*.obj
+*.fbx
+*.glb
